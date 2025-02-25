@@ -48,11 +48,6 @@ The debug panel provides tools for developers to test and debug the game.
 
 [Learn more about the Debug Panel](Debug-Panel) | [Implementation Summary](Debug-Panel-Summary)
 
-### GitHub Integration
-
-Documentation on how the project integrates with GitHub for version control and collaboration.
-
-[Learn more about GitHub Integration](GitHub-Integration)
 
 ### Visual Design
 

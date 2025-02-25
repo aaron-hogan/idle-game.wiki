@@ -12,7 +12,6 @@
   * [Visual Design](Visual-Design)
 * **[Guides](Guides)**
   * [Getting Started](Getting-Started)
-  * [Contributing](Contributing)
   * [Style Guide](Style-Guide)
 * **[Processes](Processes)**
   * [Documentation Standards](Documentation-Standards)
@@ -21,7 +20,5 @@
 * **[Project](Project)**
   * [Overview](Project-Overview)
   * [Status](Project-Status)
-  * [Todo](Project-Todo)
 * **[Specifications](Specifications)**
   * [Game Specification](Game-Specification)
-  * [Implementation Plan](Implementation-Plan)

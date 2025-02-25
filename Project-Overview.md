@@ -49,7 +49,6 @@ This minimalist approach creates a modern, accessible interface while maintainin
 ## Related Documentation
 
 - [Project Status](Project-Status)
-- [Project Todo](Project-Todo)
 - [Game Specification](Game-Specification)
 
 ## Navigation

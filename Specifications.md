@@ -5,7 +5,6 @@ This section contains the detailed specifications for the Idle Game project.
 ## Specification Documents
 
 - [Game Specification](Game-Specification) - Complete game specification document with details on game mechanics, architecture, and resource models
-- [Implementation Plan](Implementation-Plan) - Implementation strategy and roadmap for the game's development
 
 ## Game Overview
 

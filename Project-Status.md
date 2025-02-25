@@ -99,7 +99,6 @@ As development continues, we will:
 ## Related Documentation
 
 - [Project Overview](Project-Overview)
-- [Project Todo](Project-Todo)
 
 ## Navigation
 

@@ -7,7 +7,6 @@ Welcome to the Idle Game wiki! This wiki contains documentation for the game's d
 - [Features](Features) - Documentation for specific game features
   - [Debug Panel](Debug-Panel)
   - [Event System](Event-System)
-  - [GitHub Integration](GitHub-Integration)
   - [Milestone Tracking](Milestone-Tracking)
   - [Progression System](Progression-System)
   - [Resource Management](Resource-Management)
@@ -17,25 +16,19 @@ Welcome to the Idle Game wiki! This wiki contains documentation for the game's d
 
 - [Guides](Guides) - Developer guides and onboarding
   - [Getting Started](Getting-Started)
-  - [Contributing](Contributing)
   - [Style Guide](Style-Guide)
 
 - [Processes](Processes) - Development processes and standards
   - [Documentation Standards](Documentation-Standards)
-  - [Documentation Templates](Documentation-Templates)
-  - [Documentation Validation](Documentation-Validation)
   - [Testing Standards](Testing-Standards)
   - [Testing Strategies](Testing-Strategies)
-  - [Testing Templates](Testing-Templates)
 
 - [Project](Project) - Project-level information
   - [Overview](Project-Overview)
   - [Status](Project-Status)
-  - [Todo](Project-Todo)
 
 - [Specifications](Specifications) - Game specifications
   - [Game Specification](Game-Specification)
-  - [Implementation Plan](Implementation-Plan)
 
 ## Getting Started
 
@@ -48,14 +41,12 @@ To start development:
 
 For more information, see the [Getting Started Guide](Getting-Started).
 
-## Documentation Standards and Validation
+## Documentation Standards
 
 This wiki follows specific documentation standards for organization and consistency. Each feature has a standard set of documentation:
 
 - Main documentation page describing the feature
-- Implementation plan
-- Implementation summary
-- Todo list for ongoing work
+- Implementation summary with results and lessons learned
 
 For comprehensive documentation standards, refer to the [Documentation Standards](Documentation-Standards) page.
 

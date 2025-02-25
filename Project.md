@@ -6,7 +6,6 @@ This section contains information about the overall Idle Game project.
 
 - [Project Overview](Project-Overview) - General overview and introduction to the project
 - [Project Status](Project-Status) - Current status and progress of the project
-- [Project Todo](Project-Todo) - Global todo list for the project
 
 ## Project Organization
 
