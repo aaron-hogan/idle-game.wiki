@@ -4,9 +4,9 @@ This section contains guides for developers working on the Idle Game.
 
 ## Available Guides
 
-- [Getting Started](Guides-Getting-Started) - Guide for new developers to set up their environment and get started
-- [Contributing](Guides-Contributing) - Guidelines for contributing to the project
-- [Style Guide](Guides-Style-Guide) - Coding style and best practices
+- [Getting Started](Getting-Started) - Guide for new developers to set up their environment and get started
+- [Contributing](Contributing) - Guidelines for contributing to the project
+- [Style Guide](Style-Guide) - Coding style and best practices
 
 ## Using These Guides
 

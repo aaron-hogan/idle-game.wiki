@@ -5,28 +5,28 @@ Welcome to the Idle Game wiki! This wiki contains documentation for the game's d
 ## Documentation Sections
 
 - [Features](Features) - Documentation for specific game features
-  - [Debug Panel](Features-Debug-Panel)
-  - [Event System](Features-Event-System)
-  - [GitHub Integration](Features-GitHub-Integration)
-  - [Milestone Tracking](Features-Milestone-Tracking)
-  - [Progression System](Features-Progression-System)
-  - [Resource Management](Features-Resource-Management)
-  - [Resource Earning Mechanics](Features-Resource-Earning-Mechanics)
-  - [Timer](Features-Timer)
-  - [Visual Design](Features-Visual-Design)
+  - [Debug Panel](Debug-Panel)
+  - [Event System](Event-System)
+  - [GitHub Integration](GitHub-Integration)
+  - [Milestone Tracking](Milestone-Tracking)
+  - [Progression System](Progression-System)
+  - [Resource Management](Resource-Management)
+  - [Resource Earning Mechanics](Resource-Earning-Mechanics)
+  - [Timer](Timer)
+  - [Visual Design](Visual-Design)
 
 - [Guides](Guides) - Developer guides and onboarding
-  - [Getting Started](Guides-Getting-Started)
-  - [Contributing](Guides-Contributing)
-  - [Style Guide](Guides-Style-Guide)
+  - [Getting Started](Getting-Started)
+  - [Contributing](Contributing)
+  - [Style Guide](Style-Guide)
 
 - [Processes](Processes) - Development processes and standards
-  - [Documentation Standards](Processes-Documentation-Standards)
-  - [Documentation Templates](Processes-Documentation-Templates)
-  - [Documentation Validation](Processes-Documentation-Validation)
-  - [Testing Standards](Processes-Testing-Standards)
-  - [Testing Strategies](Processes-Testing-Strategies)
-  - [Testing Templates](Processes-Testing-Templates)
+  - [Documentation Standards](Documentation-Standards)
+  - [Documentation Templates](Documentation-Templates)
+  - [Documentation Validation](Documentation-Validation)
+  - [Testing Standards](Testing-Standards)
+  - [Testing Strategies](Testing-Strategies)
+  - [Testing Templates](Testing-Templates)
 
 - [Project](Project) - Project-level information
   - [Overview](Project-Overview)
@@ -34,8 +34,8 @@ Welcome to the Idle Game wiki! This wiki contains documentation for the game's d
   - [Todo](Project-Todo)
 
 - [Specifications](Specifications) - Game specifications
-  - [Game Specification](Specifications-Game-Specification)
-  - [Implementation Plan](Specifications-Implementation-Plan)
+  - [Game Specification](Game-Specification)
+  - [Implementation Plan](Implementation-Plan)
 
 ## Getting Started
 
@@ -46,7 +46,7 @@ To start development:
 3. Run `npm start` to start the development server
 4. Visit `http://localhost:8080` to view the game
 
-For more information, see the [Getting Started Guide](Guides-Getting-Started).
+For more information, see the [Getting Started Guide](Getting-Started).
 
 ## Documentation Standards and Validation
 
@@ -57,6 +57,6 @@ This wiki follows specific documentation standards for organization and consiste
 - Implementation summary
 - Todo list for ongoing work
 
-For comprehensive documentation standards, refer to the [Documentation Standards](Processes-Documentation-Standards) page.
+For comprehensive documentation standards, refer to the [Documentation Standards](Documentation-Standards) page.
 
 Last Updated: February 25, 2025

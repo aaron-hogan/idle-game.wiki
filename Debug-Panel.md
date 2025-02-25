@@ -113,9 +113,9 @@ The debug panel integrates with the game in the following ways:
 
 ## Related Documentation
 
-- [Debug Panel Implementation Plan](Features-Debug-Panel-Plan)
-- [Debug Panel Implementation Summary](Features-Debug-Panel-Summary)
-- [Debug Panel Todo List](Features-Debug-Panel-Todo)
+- [Debug Panel Implementation Plan](Debug-Panel-Plan)
+- [Debug Panel Implementation Summary](Debug-Panel-Summary)
+- [Debug Panel Todo List](Debug-Panel-Todo)
 
 ## Navigation
 

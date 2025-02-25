@@ -87,9 +87,9 @@ Let's implement a consolidated debug panel for our idle game, following our defe
 
 ## Related Documentation
 
-- [Debug Panel](Features-Debug-Panel)
-- [Debug Panel Implementation Summary](Features-Debug-Panel-Summary)
-- [Debug Panel Todo List](Features-Debug-Panel-Todo)
+- [Debug Panel](Debug-Panel)
+- [Debug Panel Implementation Summary](Debug-Panel-Summary)
+- [Debug Panel Todo List](Debug-Panel-Todo)
 
 ## Navigation
 
