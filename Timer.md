@@ -121,10 +121,7 @@ The timer system integrates with other game systems in the following ways:
 
 ## Related Documentation
 
-- [Timer Implementation Plan](Timer-Plan)
-- [Timer Implementation Summary](Timer-Summary)
 - [Timer Fix Documentation](Timer-Fix)
-- [Timer Todo List](Timer-Todo)
 
 ## Navigation
 

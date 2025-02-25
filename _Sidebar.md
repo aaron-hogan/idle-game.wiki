@@ -7,6 +7,7 @@
   * [Milestone Tracking](Milestone-Tracking)
   * [Progression System](Progression-System)
   * [Resource Management](Resource-Management)
+  * [Resource Earning Mechanics](Resource-Earning-Mechanics)
   * [Timer](Timer)
   * [Visual Design](Visual-Design)
 * **[Guides](Guides)**
@@ -14,8 +15,9 @@
   * [Contributing](Contributing)
   * [Style Guide](Style-Guide)
 * **[Processes](Processes)**
-  * [Documentation](Documentation-Standards)
-  * [Testing](Testing-Standards)
+  * [Documentation Standards](Documentation-Standards)
+  * [Testing Standards](Testing-Standards)
+  * [Testing Strategies](Testing-Strategies)
 * **[Project](Project)**
   * [Overview](Project-Overview)
   * [Status](Project-Status)

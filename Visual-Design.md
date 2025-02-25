@@ -236,9 +236,7 @@ export default Header;
 
 ## Related Documentation
 
-- [Visual Design Implementation Plan](Visual-Design-Plan)
 - [Visual Design Implementation Summary](Visual-Design-Summary)
-- [Visual Design Todo List](Visual-Design-Todo)
 
 ## Navigation
 

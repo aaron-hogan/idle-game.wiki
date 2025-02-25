@@ -99,7 +99,6 @@ The progression system integrates with several other game systems:
 
 ## Related Documentation
 
-- [Progression System Implementation Plan](Progression-System-Plan)
 - [Progression System Implementation Summary](Progression-System-Summary)
 - [Progression System Manual Testing Guide](Progression-System-Manual-Testing)
 - [Progression System Test Report](Progression-System-Test-Report)

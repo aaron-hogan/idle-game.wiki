@@ -147,9 +147,7 @@ To extend the event system with new condition or consequence types:
 
 ## Related Documentation
 
-- [Event System Implementation Plan](Event-System-Plan)
 - [Event System Implementation Summary](Event-System-Summary)
-- [Event System Todo List](Event-System-Todo)
 
 ## Navigation
 

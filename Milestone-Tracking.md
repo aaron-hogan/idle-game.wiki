@@ -120,9 +120,7 @@ To test milestone tracking:
 
 ## Related Documentation
 
-- [Milestone Tracking Implementation Plan](Milestone-Tracking-Plan)
 - [Milestone Tracking Implementation Summary](Milestone-Tracking-Summary)
-- [Milestone Tracking Todo List](Milestone-Tracking-Todo)
 - [Progression System](Progression-System)
 
 ## Navigation

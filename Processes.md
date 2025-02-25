@@ -11,8 +11,8 @@ This page documents the core development processes for the Idle Game project.
 ## Testing Processes
 
 - [Testing Standards](Testing-Standards) - Guidelines for test creation and maintenance
-- [Testing Templates](Testing-Templates) - Templates for test plans and reports
 - [Testing Strategies](Testing-Strategies) - Approaches to testing different aspects of the game
+- [Testing Templates](Testing-Templates) - Templates for test plans and reports
 
 ## Development Process Updates
 
